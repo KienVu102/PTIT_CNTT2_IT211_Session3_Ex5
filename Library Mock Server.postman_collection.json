@@ -1,0 +1,784 @@
+{
+  "info": {
+    "_postman_id": "1cbb60c8-da4c-4094-be47-c0addf377885",
+    "name": "Library Mock Server",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "48474163",
+    "_collection_link": "https://go.postman.co/collection/48474163-1cbb60c8-da4c-4094-be47-c0addf377885?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "books",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://595f2e2f-83b6-4ce3-bf63-b3d2c5f08796.mock.pstmn.io/books",
+          "protocol": "https",
+          "host": [
+            "595f2e2f-83b6-4ce3-bf63-b3d2c5f08796",
+            "mock",
+            "pstmn",
+            "io"
+          ],
+          "path": [
+            "books"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://595f2e2f-83b6-4ce3-bf63-b3d2c5f08796.mock.pstmn.io/books",
+              "protocol": "https",
+              "host": [
+                "595f2e2f-83b6-4ce3-bf63-b3d2c5f08796",
+                "mock",
+                "pstmn",
+                "io"
+              ],
+              "path": [
+                "books"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "",
+          "header": [
+            {
+              "key": ":status",
+              "value": 404
+            },
+            {
+              "key": "date",
+              "value": "Mon, 18 May 2026 15:15:49 GMT"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "x-srv-trace",
+              "value": "v=1;t=dc7cbcd8f7aa7ebc"
+            },
+            {
+              "key": "x-srv-span",
+              "value": "v=1;s=a054e8c614699f22"
+            },
+            {
+              "key": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "key": "x-ratelimit-limit",
+              "value": "120"
+            },
+            {
+              "key": "x-ratelimit-remaining",
+              "value": "119"
+            },
+            {
+              "key": "x-ratelimit-reset",
+              "value": "1779117409"
+            },
+            {
+              "key": "etag",
+              "value": "W/\"10f-iQ/6cTHOHhQG6g/jbUGqClHk7Zg\""
+            },
+            {
+              "key": "vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "key": "x-envoy-upstream-service-time",
+              "value": "175"
+            },
+            {
+              "key": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "key": "set-cookie",
+              "value": "__cf_bm=Kh644Adlr2xBwIe7Ai7s6l7D9_RFysulineQYdT4mFM-1779117349.125971-1.0.1.1-WMQX_2T8XEEcAJMyFJ0k9btJ8lKuCmiJN.UQygKdJSpLWQUK9x2JdieBrAnIbVUEDJ.cZQsLyfgnrYHB9H3rpHVYFS0jrl.Wf2UEA0hZ5iH3y3scpGo4Ilse8K2qFXsU; HttpOnly; SameSite=None; Secure; Path=/; Domain=pstmn.io; Expires=Mon, 18 May 2026 15:45:49 GMT"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "server",
+              "value": "cloudflare"
+            },
+            {
+              "key": "cf-ray",
+              "value": "9fdbd1c8093bdd8a-HKG"
+            }
+          ],
+          "cookie": [
+            {
+              "expires": "Invalid Date",
+              "domain": "",
+              "path": ""
+            }
+          ],
+          "body": "[\n  {\n    \"id\": 1,\n    \"title\": \"Số Đỏ\",\n    \"author\": \"Vũ Trọng Phụng\",\n    \"year\": 1936,\n    \"available\": true\n  },\n  {\n    \"id\": 2,\n    \"title\": \"Tắt Đèn\",\n    \"author\": \"Ngô Tất Tố\",\n    \"year\": 1937,\n    \"available\": false\n  },\n  {\n    \"id\": 3,\n    \"title\": \"Lão Hạc\",\n    \"author\": \"Nam Cao\",\n    \"year\": 1943,\n    \"available\": true\n  }\n]"
+        }
+      ]
+    },
+    {
+      "name": "books/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://595f2e2f-83b6-4ce3-bf63-b3d2c5f08796.mock.pstmn.io/books/1",
+          "protocol": "https",
+          "host": [
+            "595f2e2f-83b6-4ce3-bf63-b3d2c5f08796",
+            "mock",
+            "pstmn",
+            "io"
+          ],
+          "path": [
+            "books",
+            "1"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://595f2e2f-83b6-4ce3-bf63-b3d2c5f08796.mock.pstmn.io/books/1",
+              "protocol": "https",
+              "host": [
+                "595f2e2f-83b6-4ce3-bf63-b3d2c5f08796",
+                "mock",
+                "pstmn",
+                "io"
+              ],
+              "path": [
+                "books",
+                "1"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "",
+          "header": [
+            {
+              "key": ":status",
+              "value": 404
+            },
+            {
+              "key": "date",
+              "value": "Mon, 18 May 2026 15:15:49 GMT"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "x-srv-trace",
+              "value": "v=1;t=dc7cbcd8f7aa7ebc"
+            },
+            {
+              "key": "x-srv-span",
+              "value": "v=1;s=a054e8c614699f22"
+            },
+            {
+              "key": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "key": "x-ratelimit-limit",
+              "value": "120"
+            },
+            {
+              "key": "x-ratelimit-remaining",
+              "value": "119"
+            },
+            {
+              "key": "x-ratelimit-reset",
+              "value": "1779117409"
+            },
+            {
+              "key": "etag",
+              "value": "W/\"10f-iQ/6cTHOHhQG6g/jbUGqClHk7Zg\""
+            },
+            {
+              "key": "vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "key": "x-envoy-upstream-service-time",
+              "value": "175"
+            },
+            {
+              "key": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "key": "set-cookie",
+              "value": "__cf_bm=Kh644Adlr2xBwIe7Ai7s6l7D9_RFysulineQYdT4mFM-1779117349.125971-1.0.1.1-WMQX_2T8XEEcAJMyFJ0k9btJ8lKuCmiJN.UQygKdJSpLWQUK9x2JdieBrAnIbVUEDJ.cZQsLyfgnrYHB9H3rpHVYFS0jrl.Wf2UEA0hZ5iH3y3scpGo4Ilse8K2qFXsU; HttpOnly; SameSite=None; Secure; Path=/; Domain=pstmn.io; Expires=Mon, 18 May 2026 15:45:49 GMT"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "server",
+              "value": "cloudflare"
+            },
+            {
+              "key": "cf-ray",
+              "value": "9fdbd1c8093bdd8a-HKG"
+            }
+          ],
+          "cookie": [
+            {
+              "expires": "Invalid Date",
+              "domain": "",
+              "path": ""
+            }
+          ],
+          "body": "{\n  \"id\": 1,\n  \"title\": \"Số Đỏ\",\n  \"author\": \"Vũ Trọng Phụng\",\n  \"year\": 1936,\n  \"available\": true\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "https://595f2e2f-83b6-4ce3-bf63-b3d2c5f08796.mock.pstmn.io/books",
+          "protocol": "https",
+          "host": [
+            "595f2e2f-83b6-4ce3-bf63-b3d2c5f08796",
+            "mock",
+            "pstmn",
+            "io"
+          ],
+          "path": [
+            "books"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "https://595f2e2f-83b6-4ce3-bf63-b3d2c5f08796.mock.pstmn.io/books",
+              "protocol": "https",
+              "host": [
+                "595f2e2f-83b6-4ce3-bf63-b3d2c5f08796",
+                "mock",
+                "pstmn",
+                "io"
+              ],
+              "path": [
+                "books"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": "",
+          "header": [
+            {
+              "key": ":status",
+              "value": 404
+            },
+            {
+              "key": "date",
+              "value": "Tue, 19 May 2026 05:33:24 GMT"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "x-srv-trace",
+              "value": "v=1;t=470d367c1478ebd9"
+            },
+            {
+              "key": "x-srv-span",
+              "value": "v=1;s=7e9864a8e987fd61"
+            },
+            {
+              "key": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "key": "x-ratelimit-limit",
+              "value": "120"
+            },
+            {
+              "key": "x-ratelimit-remaining",
+              "value": "119"
+            },
+            {
+              "key": "x-ratelimit-reset",
+              "value": "1779168863"
+            },
+            {
+              "key": "etag",
+              "value": "W/\"f3-HBiIyJWUHUWX/oPT7Emp7x0Nxms\""
+            },
+            {
+              "key": "vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "key": "x-envoy-upstream-service-time",
+              "value": "121"
+            },
+            {
+              "key": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "key": "set-cookie",
+              "value": "__cf_bm=LlNP7EDzgaB857rgTtFtbA0KzjgAflVx8Zxoq2fU118-1779168803.690595-1.0.1.1-0c25e9TpL_sXxGxW3q84bCP8UBpRJt3HA.j_FLVhCGLAlVo7EE6osBfD2kQup0gpE18PiBovIplifhoHpKibWzSsWUPIEK_gzCZ36qJmxgcpz.IfHJgRa.ivbUl8LXff; HttpOnly; SameSite=None; Secure; Path=/; Domain=pstmn.io; Expires=Tue, 19 May 2026 06:03:24 GMT"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "server",
+              "value": "cloudflare"
+            },
+            {
+              "key": "cf-ray",
+              "value": "9fe0b9ff0fc290e4-HKG"
+            }
+          ],
+          "cookie": [
+            {
+              "expires": "Invalid Date",
+              "domain": "",
+              "path": ""
+            }
+          ],
+          "body": "{\n  \"id\": 4,\n  \"title\": \"Chí Phèo\",\n  \"author\": \"Nam Cao\",\n  \"year\": 1941,\n  \"available\": true\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "https://595f2e2f-83b6-4ce3-bf63-b3d2c5f08796.mock.pstmn.io/books/1",
+          "protocol": "https",
+          "host": [
+            "595f2e2f-83b6-4ce3-bf63-b3d2c5f08796",
+            "mock",
+            "pstmn",
+            "io"
+          ],
+          "path": [
+            "books",
+            "1"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "PUT",
+            "header": [],
+            "url": {
+              "raw": "https://595f2e2f-83b6-4ce3-bf63-b3d2c5f08796.mock.pstmn.io/books/1",
+              "protocol": "https",
+              "host": [
+                "595f2e2f-83b6-4ce3-bf63-b3d2c5f08796",
+                "mock",
+                "pstmn",
+                "io"
+              ],
+              "path": [
+                "books",
+                "1"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "",
+          "header": [
+            {
+              "key": ":status",
+              "value": 404
+            },
+            {
+              "key": "date",
+              "value": "Tue, 19 May 2026 05:36:38 GMT"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "x-srv-trace",
+              "value": "v=1;t=bee00a88747989be"
+            },
+            {
+              "key": "x-srv-span",
+              "value": "v=1;s=161dde528fdc494c"
+            },
+            {
+              "key": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "key": "x-ratelimit-limit",
+              "value": "120"
+            },
+            {
+              "key": "x-ratelimit-remaining",
+              "value": "119"
+            },
+            {
+              "key": "x-ratelimit-reset",
+              "value": "1779169058"
+            },
+            {
+              "key": "etag",
+              "value": "W/\"f3-HBiIyJWUHUWX/oPT7Emp7x0Nxms\""
+            },
+            {
+              "key": "vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "key": "x-envoy-upstream-service-time",
+              "value": "157"
+            },
+            {
+              "key": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "key": "set-cookie",
+              "value": "__cf_bm=SWImVHJMCAD1TB1oN3uuA0ycDNjH7_Ooj03kxOGZeII-1779168998.3781016-1.0.1.1-pHId8nrS6Ld302a8idp2iezZwd_DyW5Phz4ulsoFa_jsPTWWzs_Lym23dgfMK_.z4Hi5SWaXsWwhPZm4uGj1Cr0SRuF9VAlN0qrGTjF70XxrS.o7ZPLABorHF8t_fyZo; HttpOnly; SameSite=None; Secure; Path=/; Domain=pstmn.io; Expires=Tue, 19 May 2026 06:06:38 GMT"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "server",
+              "value": "cloudflare"
+            },
+            {
+              "key": "cf-ray",
+              "value": "9fe0bebfdefb09d4-HKG"
+            }
+          ],
+          "cookie": [
+            {
+              "expires": "Invalid Date",
+              "domain": "",
+              "path": ""
+            }
+          ],
+          "body": "{\n  \"id\": 1,\n  \"title\": \"Số Đỏ (Phiên bản mới)\",\n  \"author\": \"Vũ Trọng Phụng\",\n  \"year\": 1936,\n  \"available\": false\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "https://595f2e2f-83b6-4ce3-bf63-b3d2c5f08796.mock.pstmn.io/books/1",
+          "protocol": "https",
+          "host": [
+            "595f2e2f-83b6-4ce3-bf63-b3d2c5f08796",
+            "mock",
+            "pstmn",
+            "io"
+          ],
+          "path": [
+            "books",
+            "1"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "https://595f2e2f-83b6-4ce3-bf63-b3d2c5f08796.mock.pstmn.io/books/1",
+              "protocol": "https",
+              "host": [
+                "595f2e2f-83b6-4ce3-bf63-b3d2c5f08796",
+                "mock",
+                "pstmn",
+                "io"
+              ],
+              "path": [
+                "books",
+                "1"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "",
+          "header": [
+            {
+              "key": ":status",
+              "value": 404
+            },
+            {
+              "key": "date",
+              "value": "Tue, 19 May 2026 05:38:08 GMT"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "x-srv-trace",
+              "value": "v=1;t=a159ab640fd08702"
+            },
+            {
+              "key": "x-srv-span",
+              "value": "v=1;s=fb8ebf0b090a607f"
+            },
+            {
+              "key": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "key": "x-ratelimit-limit",
+              "value": "120"
+            },
+            {
+              "key": "x-ratelimit-remaining",
+              "value": "119"
+            },
+            {
+              "key": "x-ratelimit-reset",
+              "value": "1779169148"
+            },
+            {
+              "key": "etag",
+              "value": "W/\"f3-HBiIyJWUHUWX/oPT7Emp7x0Nxms\""
+            },
+            {
+              "key": "vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "key": "x-envoy-upstream-service-time",
+              "value": "160"
+            },
+            {
+              "key": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "key": "set-cookie",
+              "value": "__cf_bm=4WtXZfW7_mMKnfI6R6F_BJPuZoNmusJ539Q8wXAwASU-1779169087.9674392-1.0.1.1-txdla8NSDer1JEcb5zRV5i9DxPT9armvPd8UPcvSAmXxXRcCma2tEUXNcwMpnZIGa4QNGEvHCFovyT4fJCzZu6udHekneQiT4HI4R47wi.vSNaTTkbPSGYPEAkZzaVZC; HttpOnly; SameSite=None; Secure; Path=/; Domain=pstmn.io; Expires=Tue, 19 May 2026 06:08:08 GMT"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "server",
+              "value": "cloudflare"
+            },
+            {
+              "key": "cf-ray",
+              "value": "9fe0c0efcb4de2ea-HKG"
+            }
+          ],
+          "cookie": [
+            {
+              "expires": "Invalid Date",
+              "domain": "",
+              "path": ""
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"message\": \"Xóa sách thành công\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://595f2e2f-83b6-4ce3-bf63-b3d2c5f08796.mock.pstmn.io/books?author=UnknownAuthor",
+              "protocol": "https",
+              "host": [
+                "595f2e2f-83b6-4ce3-bf63-b3d2c5f08796",
+                "mock",
+                "pstmn",
+                "io"
+              ],
+              "path": [
+                "books"
+              ],
+              "query": [
+                {
+                  "key": "author",
+                  "value": "UnknownAuthor"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "",
+          "header": [
+            {
+              "key": ":status",
+              "value": 200
+            },
+            {
+              "key": "date",
+              "value": "Tue, 19 May 2026 05:39:38 GMT"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "x-srv-trace",
+              "value": "v=1;t=dc7cbcd8f7aa7ebc"
+            },
+            {
+              "key": "x-srv-span",
+              "value": "v=1;s=a054e8c614699f22"
+            },
+            {
+              "key": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "key": "x-ratelimit-limit",
+              "value": "120"
+            },
+            {
+              "key": "x-ratelimit-remaining",
+              "value": "119"
+            },
+            {
+              "key": "x-ratelimit-reset",
+              "value": "1779117409"
+            },
+            {
+              "key": "etag",
+              "value": "W/\"10f-iQ/6cTHOHhQG6g/jbUGqClHk7Zg\""
+            },
+            {
+              "key": "vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "key": "x-envoy-upstream-service-time",
+              "value": "126"
+            },
+            {
+              "key": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "key": "set-cookie",
+              "value": "__cf_bm=bHacWcFXZT8cWiW_cibWF.619O_pNtI8ycb8FysIqwU-1779169177.7607355-1.0.1.1-dcCd8SaxzsmXLOg.Bp5vz0H7m3p2CedERI5AxYjWD68UiHdHavrpgBNHtSZ.IDszjZaLt49BFZlFrkk4Ft.vX5tZCFiKsTaNbmFdnbehWOmFYYM_8VLTUlVknlaSPC2B; HttpOnly; SameSite=None; Secure; Path=/; Domain=pstmn.io; Expires=Tue, 19 May 2026 06:09:38 GMT"
+            },
+            {
+              "key": "server",
+              "value": "cloudflare"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "cf-ray",
+              "value": "9fe0c3210d07e2ea-HKG"
+            }
+          ],
+          "cookie": [
+            {
+              "expires": "Invalid Date",
+              "domain": "",
+              "path": ""
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"message\": \"No books found for the given author\",\n  \"data\": []\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://595f2e2f-83b6-4ce3-bf63-b3d2c5f08796.mock.pstmn.io/books?author=UnknownAuthor",
+          "protocol": "https",
+          "host": [
+            "595f2e2f-83b6-4ce3-bf63-b3d2c5f08796",
+            "mock",
+            "pstmn",
+            "io"
+          ],
+          "path": [
+            "books"
+          ],
+          "query": [
+            {
+              "key": "author",
+              "value": "UnknownAuthor"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "url",
+      "value": "https://595f2e2f-83b6-4ce3-bf63-b3d2c5f08796.mock.pstmn.io"
+    }
+  ]
+}
